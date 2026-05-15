@@ -1,0 +1,59 @@
+{
+  "task": "ClinTox",
+  "top_features": [
+    "BalabanJ",
+    "MinPartialCharge",
+    "fr_quatN",
+    "SMR_VSA3",
+    "BCUT2D_LOGPLOW",
+    "BCUT2D_MRLOW",
+    "MaxPartialCharge",
+    "MinAbsEStateIndex",
+    "MaxEStateIndex",
+    "HallKierAlpha"
+  ],
+  "per_method_top10": {
+    "random_forest_top10": [
+      "BalabanJ",
+      "BCUT2D_MRLOW",
+      "MinAbsEStateIndex",
+      "BCUT2D_LOGPLOW",
+      "SMR_VSA3",
+      "MaxAbsPartialCharge",
+      "MinPartialCharge",
+      "MolLogP",
+      "MaxPartialCharge",
+      "FpDensityMorgan3"
+    ],
+    "mutual_info_top10": [
+      "BCUT2D_MRLOW",
+      "BalabanJ",
+      "BCUT2D_LOGPLOW",
+      "SMR_VSA3",
+      "MinAbsEStateIndex",
+      "fr_quatN",
+      "MinPartialCharge",
+      "PEOE_VSA2",
+      "SlogP_VSA2",
+      "TPSA"
+    ],
+    "l1_logreg_top10": [
+      "fr_quatN",
+      "BalabanJ",
+      "MinPartialCharge",
+      "NumUnspecifiedAtomStereoCenters",
+      "NumSaturatedCarbocycles",
+      "SMR_VSA6",
+      "fr_Ndealkylation1",
+      "fr_guanido",
+      "fr_lactam",
+      "MaxPartialCharge"
+    ]
+  },
+  "rf_ceiling_train_acc": 0.9858108108108108,
+  "rf_ceiling_test_acc": 0.98,
+  "n_train_used": 1480,
+  "n_test_used": 100,
+  "dedup_threshold": 0.9,
+  "max_train_rows": 10000
+}

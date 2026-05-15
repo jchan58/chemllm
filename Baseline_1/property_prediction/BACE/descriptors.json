@@ -1,0 +1,59 @@
+{
+  "task": "BACE",
+  "top_features": [
+    "BertzCT",
+    "PEOE_VSA7",
+    "MaxAbsEStateIndex",
+    "SlogP_VSA2",
+    "BCUT2D_LOGPLOW",
+    "MaxPartialCharge",
+    "TPSA",
+    "BCUT2D_MWLOW",
+    "MinEStateIndex",
+    "EState_VSA8"
+  ],
+  "per_method_top10": {
+    "random_forest_top10": [
+      "MaxEStateIndex",
+      "MaxAbsEStateIndex",
+      "BertzCT",
+      "MinEStateIndex",
+      "BCUT2D_LOGPLOW",
+      "VSA_EState2",
+      "BCUT2D_MRLOW",
+      "TPSA",
+      "Chi2v",
+      "BCUT2D_MWLOW"
+    ],
+    "mutual_info_top10": [
+      "BCUT2D_LOGPLOW",
+      "MinPartialCharge",
+      "BCUT2D_MRLOW",
+      "MinAbsPartialCharge",
+      "MaxAbsPartialCharge",
+      "MaxPartialCharge",
+      "BCUT2D_MRHI",
+      "SlogP_VSA2",
+      "BCUT2D_MWHI",
+      "BCUT2D_MWLOW"
+    ],
+    "l1_logreg_top10": [
+      "BertzCT",
+      "fr_alkyl_halide",
+      "NumSaturatedCarbocycles",
+      "fr_NH2",
+      "VSA_EState7",
+      "PEOE_VSA7",
+      "FpDensityMorgan2",
+      "fr_ester",
+      "fr_guanido",
+      "fr_aryl_methyl"
+    ]
+  },
+  "rf_ceiling_train_acc": 0.9894249834765367,
+  "rf_ceiling_test_acc": 0.99,
+  "n_train_used": 1513,
+  "n_test_used": 100,
+  "dedup_threshold": 0.9,
+  "max_train_rows": 10000
+}

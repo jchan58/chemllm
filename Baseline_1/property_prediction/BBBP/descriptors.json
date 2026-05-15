@@ -1,0 +1,59 @@
+{
+  "task": "BBBP",
+  "top_features": [
+    "NumHDonors",
+    "PEOE_VSA10",
+    "qed",
+    "MinPartialCharge",
+    "TPSA",
+    "PEOE_VSA9",
+    "fr_lactam",
+    "VSA_EState3",
+    "PEOE_VSA1",
+    "EState_VSA10"
+  ],
+  "per_method_top10": {
+    "random_forest_top10": [
+      "TPSA",
+      "VSA_EState3",
+      "PEOE_VSA10",
+      "NumHDonors",
+      "NHOHCount",
+      "NOCount",
+      "NumHeteroatoms",
+      "EState_VSA10",
+      "qed",
+      "VSA_EState5"
+    ],
+    "mutual_info_top10": [
+      "TPSA",
+      "MinPartialCharge",
+      "SMR_VSA1",
+      "MaxAbsPartialCharge",
+      "PEOE_VSA1",
+      "BCUT2D_MWHI",
+      "PEOE_VSA10",
+      "MinAbsPartialCharge",
+      "MaxPartialCharge",
+      "BCUT2D_MRLOW"
+    ],
+    "l1_logreg_top10": [
+      "NumHDonors",
+      "fr_lactam",
+      "qed",
+      "fr_imide",
+      "fr_Ar_COO",
+      "fr_Ar_OH",
+      "fr_alkyl_halide",
+      "PEOE_VSA9",
+      "fr_sulfonamd",
+      "NumSaturatedHeterocycles"
+    ]
+  },
+  "rf_ceiling_train_acc": 0.9936243256498284,
+  "rf_ceiling_test_acc": 1.0,
+  "n_train_used": 2039,
+  "n_test_used": 100,
+  "dedup_threshold": 0.9,
+  "max_train_rows": 10000
+}

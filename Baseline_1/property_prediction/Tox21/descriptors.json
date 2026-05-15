@@ -1,0 +1,59 @@
+{
+  "task": "Tox21",
+  "top_features": [
+    "FractionCSP3",
+    "MinAbsPartialCharge",
+    "AvgIpc",
+    "MinPartialCharge",
+    "BertzCT",
+    "SMR_VSA10",
+    "Chi3v",
+    "SlogP_VSA6",
+    "MaxAbsPartialCharge",
+    "FpDensityMorgan1"
+  ],
+  "per_method_top10": {
+    "random_forest_top10": [
+      "MolLogP",
+      "BertzCT",
+      "SlogP_VSA2",
+      "BCUT2D_LOGPHI",
+      "BCUT2D_LOGPLOW",
+      "FractionCSP3",
+      "HeavyAtomMolWt",
+      "MolWt",
+      "Ipc",
+      "SMR_VSA10"
+    ],
+    "mutual_info_top10": [
+      "MinPartialCharge",
+      "MaxAbsPartialCharge",
+      "BCUT2D_MWHI",
+      "MaxPartialCharge",
+      "MinAbsPartialCharge",
+      "ExactMolWt",
+      "SMR_VSA7",
+      "HeavyAtomMolWt",
+      "AvgIpc",
+      "Chi1"
+    ],
+    "l1_logreg_top10": [
+      "VSA_EState1",
+      "SMR_VSA3",
+      "SlogP_VSA10",
+      "TPSA",
+      "FractionCSP3",
+      "Chi3v",
+      "fr_ketone",
+      "SlogP_VSA8",
+      "fr_nitro",
+      "FpDensityMorgan1"
+    ]
+  },
+  "rf_ceiling_train_acc": 0.9923807144641519,
+  "rf_ceiling_test_acc": 0.99,
+  "n_train_used": 8006,
+  "n_test_used": 100,
+  "dedup_threshold": 0.9,
+  "max_train_rows": 10000
+}

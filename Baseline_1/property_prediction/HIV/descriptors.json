@@ -1,0 +1,59 @@
+{
+  "task": "HIV",
+  "top_features": [
+    "BCUT2D_MRHI",
+    "BCUT2D_MWLOW",
+    "VSA_EState1",
+    "BCUT2D_MWHI",
+    "MinAbsPartialCharge",
+    "PEOE_VSA10",
+    "BalabanJ",
+    "BCUT2D_LOGPLOW",
+    "AvgIpc",
+    "PEOE_VSA7"
+  ],
+  "per_method_top10": {
+    "random_forest_top10": [
+      "fr_azide",
+      "BCUT2D_MRHI",
+      "BCUT2D_LOGPLOW",
+      "MinEStateIndex",
+      "SPS",
+      "FpDensityMorgan3",
+      "VSA_EState4",
+      "BCUT2D_MWLOW",
+      "FpDensityMorgan1",
+      "MaxAbsEStateIndex"
+    ],
+    "mutual_info_top10": [
+      "BCUT2D_MWHI",
+      "BCUT2D_MRHI",
+      "MaxPartialCharge",
+      "MaxAbsPartialCharge",
+      "BCUT2D_MRLOW",
+      "SMR_VSA10",
+      "MinPartialCharge",
+      "MinAbsPartialCharge",
+      "SMR_VSA5",
+      "PEOE_VSA10"
+    ],
+    "l1_logreg_top10": [
+      "fr_azide",
+      "FractionCSP3",
+      "BCUT2D_MRHI",
+      "BCUT2D_MWLOW",
+      "fr_NH0",
+      "MinAbsEStateIndex",
+      "BCUT2D_LOGPHI",
+      "fr_azo",
+      "fr_Ar_COO",
+      "VSA_EState1"
+    ]
+  },
+  "rf_ceiling_train_acc": 1.0,
+  "rf_ceiling_test_acc": 0.85,
+  "n_train_used": 10000,
+  "n_test_used": 100,
+  "dedup_threshold": 0.9,
+  "max_train_rows": 10000
+}
